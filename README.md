@@ -7,3 +7,4 @@ It helps online sellers create SEO-friendly product titles, professional descrip
 **Goal:** Simplify e-commerce product listing creation through AI-powered automation, improve listing quality, and save sellers valuable time.
 
 **Tech Stack:** Python | Streamlit | Google Gemini API | Python-dotenv
+**How to use:**Create a file named as .env and add GEMINI_API_KEY="add you API" and then run this.
