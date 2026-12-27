@@ -1,4 +1,4 @@
-🚀 **AI Listing Optimizer**
+🚀 **AI Listing Optimizer (Prototype)**
 
 An AI-powered e-commerce listing generation tool built with Python, Streamlit, and Google Gemini API.
 
