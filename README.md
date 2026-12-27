@@ -1,4 +1,5 @@
 🚀 **AI Listing Optimizer (Prototype)**
+(This is a prototype app updated version will be uploaded as listify-ai)
 
 An AI-powered e-commerce listing generation tool built with Python, Streamlit, and Google Gemini API.
 
